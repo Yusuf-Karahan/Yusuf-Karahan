@@ -1,12 +1,11 @@
 <div align="center">
   <h1>Yusuf Karahan</h1>
   <p><strong>Full-Stack Developer</strong> · Web, Mobile &amp; SaaS</p>
-  <p>Bursa, Türkiye (UTC+3) · Open to remote roles</p>
   <p>
-    <a href="https://www.linkedin.com/in/yusuf-karahan-236656347/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square" alt="Connect with Yusuf on LinkedIn"></a>
-    <a href="mailto:yusufkarahan6116@gmail.com" title="yusufkarahan6116@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square" alt="Email Yusuf at yusufkarahan6116@gmail.com"></a>
+    <a href="mailto:yusufkarahan6116@gmail.com" title="yusufkarahan6116@gmail.com"><img src="./assets/email-badge.svg" height="28" alt="Email: yusufkarahan6116@gmail.com"></a>
+    <a href="https://www.linkedin.com/in/yusuf-karahan-236656347/"><img src="https://img.shields.io/badge/LinkedIn-Yusuf_Karahan-0A66C2?style=for-the-badge&amp;labelColor=484F58" height="28" alt="LinkedIn: Yusuf Karahan"></a>
+    <img src="https://img.shields.io/badge/Location-Bursa%2C_TR-24292F?style=for-the-badge&amp;labelColor=484F58" height="28" alt="Location: Bursa, Türkiye">
   </p>
-  <p><code>yusufkarahan6116@gmail.com</code></p>
 </div>
 
 ## About me
