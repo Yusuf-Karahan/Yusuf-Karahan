@@ -6,6 +6,7 @@
     <a href="https://www.linkedin.com/in/yusuf-karahan-236656347/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square" alt="Connect with Yusuf on LinkedIn"></a>
     <a href="mailto:yusufkarahan6116@gmail.com" title="yusufkarahan6116@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square" alt="Email Yusuf at yusufkarahan6116@gmail.com"></a>
   </p>
+  <p><code>yusufkarahan6116@gmail.com</code></p>
 </div>
 
 ## About me
