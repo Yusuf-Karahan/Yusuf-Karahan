@@ -4,6 +4,7 @@
   <p>Bursa, Türkiye (UTC+3) · Open to remote roles</p>
   <p>
     <a href="https://www.linkedin.com/in/yusuf-karahan-236656347/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square" alt="Connect with Yusuf on LinkedIn"></a>
+    <a href="mailto:yusufkarahan6116@gmail.com" title="yusufkarahan6116@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=flat-square" alt="Email Yusuf at yusufkarahan6116@gmail.com"></a>
   </p>
 </div>
 
@@ -23,9 +24,23 @@ I build web and SaaS applications across the frontend, backend, and data layers.
   <img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,tailwind,git&amp;theme=dark" alt="JavaScript, React, Next.js, Node.js, Tailwind CSS, and Git">
 </p>
 
-**Backend & data:** Node.js, REST APIs, Directus, SQL  
-**Test & delivery:** Playwright, Git, Docker  
-**Mobile:** React Native, Expo
+### Backend and Data
+
+- Node.js, REST APIs, Directus, and SQL
+- JWT authentication, role-based permissions, session management, and refresh-token flows
+
+### Frontend and Mobile
+
+- React, Next.js, and JavaScript
+- React Native with Expo and React Native CLI
+- Internationalization (i18n), responsive design, page metadata, and technical SEO
+
+### Integrations and Product Features
+
+- Payment integrations with PayTR, NOWPayments, and Dodo Payments
+- Telegram bot and Mini App SDK integration
+
+**Testing and delivery:** Playwright, Git, and Docker
 
 ## Selected projects
 
