@@ -1,23 +1,48 @@
-# Yusuf Karahan
+<div align="center">
+  <h1>Yusuf Karahan</h1>
+  <p><strong>Full-Stack Developer</strong> · Web, Mobile &amp; SaaS</p>
+  <p>Bursa, Türkiye (UTC+3) · Open to remote roles</p>
+  <p>
+    <a href="https://www.linkedin.com/in/yusuf-karahan-236656347/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square" alt="Connect with Yusuf on LinkedIn"></a>
+  </p>
+</div>
 
-**Full-Stack Developer · Web & SaaS**  
-Bursa, Türkiye (UTC+3) · [LinkedIn](https://www.linkedin.com/in/yusuf-karahan-236656347/)
+## About me
 
-I build web and SaaS features across frontend, backend, and data. Over nearly two years of professional experience, I've developed responsive interfaces with React and Next.js, built custom APIs with Node.js and Directus, and worked with relational data and SQL.
+I build web and SaaS applications across the frontend, backend, and data layers. I have nearly two years of professional experience at Yunsoft, where I contributed to web and mobile products, built custom APIs, and worked with SQL and content management systems.
 
-## Selected work
+## What I build
 
-| Project | My contribution |
-| --- | --- |
-| AI video platform | Implemented backend logic for credit usage and refunds, then integrated payment flows with the React application. |
-| CMS-driven website | Built automatic page generation from Directus content and implemented sitemaps, canonical URLs, and language alternates. |
-| Product marketing website | Designed and built a responsive Next.js site with multilingual routing, dynamic content, and technical SEO. |
-| SaaS application | Contributed reusable UI components, integrated pricing data, and tested application fixes. |
+- **Web and SaaS applications.** Responsive React and Next.js interfaces, multilingual websites, and reusable UI components.
+- **APIs and CMS-driven systems.** Node.js services, Directus extensions, and workflows backed by relational data.
+- **Mobile apps and integrations.** React Native and Expo apps, Telegram Mini Apps, and integrations for payments and AI services.
 
-## Tools I work with
+## Core stack
 
-- **Frontend:** JavaScript, React, Next.js, HTML, CSS, Tailwind CSS
-- **Backend and data:** Node.js, REST APIs, Directus, SQL
-- **Development:** Git, Playwright, AI-assisted development with code review and testing
+<p>
+  <img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,tailwind,git&amp;theme=dark" alt="JavaScript, React, Next.js, Node.js, Tailwind CSS, and Git">
+</p>
 
-Open to remote full-stack and frontend roles.
+**Backend & data:** Node.js, REST APIs, Directus, SQL  
+**Test & delivery:** Playwright, Git, Docker  
+**Mobile:** React Native, Expo
+
+## Selected projects
+
+### [Novasis AI](https://novasis.ai/)
+
+An AI-assisted work management platform that brings teams' projects, tasks, customer records, and files into one place.
+
+**My role:** Contributed to the development of the public website and the SaaS application.
+
+### [Clipmatic AI](https://clipmaticai.com/)
+
+An AI video creation platform for producing short-form content for TikTok, Instagram Reels, and YouTube Shorts.
+
+**My role:** Contributed to the development of the platform across the frontend and backend.
+
+### [Yunsoft website](https://yunsoft.com/)
+
+The company website for exploring Yunsoft’s software products, services, and work.
+
+**My role:** Contributed to the development and ongoing maintenance of the corporate website and its CMS-driven publishing features.
